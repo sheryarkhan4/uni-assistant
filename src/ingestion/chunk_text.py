@@ -41,7 +41,7 @@ for p in pages:
         if is_noise(line):
             continue
         if HEADING.match(line) and len(line) < 80:
-            section = line.title() if line.isupper() else line
+            section = line
             continue
         if section not in sections:
             sections[section] = []
