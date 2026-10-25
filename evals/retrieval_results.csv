@@ -1,0 +1,6 @@
+ID,Question,Expected pages,Answerable,Rank of correct chunk,Retrieved pages
+1,Until when can I add or drop a course?,,False,,29-30 | 19-20 | 19-19 | 17-17 | 11-11
+2,Is smoking allowed on campus?,,False,,10-11 | 11-11 | 37-37 | 46-47 | 11-12
+3,What is the minimum punishment for cheating in an exam?,,False,,26-27 | 23-24 | 26-26 | 23-23 | 27-28
+4,"How many books can an undergraduate borrow, and for how long?",,False,,19-20 | 18-18 | 19-19 | 33-33 | 34-35
+5,Which campuses have in-campus hostels?,,False,,45-45 | 10-11 | 33-34 | 11-11 | 9-10
