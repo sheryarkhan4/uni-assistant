@@ -14,6 +14,7 @@ NOISE_LINES = {
     "national university of computer and emerging sciences",
 }
 HEADING = re.compile(r"^(CODE OF CONDUCT|[IVX]+\s*[-–.]\s*\S.*)$")
+CAMPUS = re.compile(r"^[\w\- ]+ Campus$")
 
 
 def clean_line(line):
@@ -28,9 +29,10 @@ def is_noise(line):
 with open(IN_FILE, encoding="utf-8") as f:
     pages = json.load(f)
 
-# 1) Collect (section, page, line) for every useful line
+# 1) Collect (page, line) for every useful line, grouped by section
 section = "Code of Conduct"
-sections = {}   # section name -> list of (page, line)
+base = section          # last real heading, used to build campus sub-sections
+sections = {}           # section name -> list of (page, line)
 order = []
 
 for p in pages:
@@ -42,6 +44,11 @@ for p in pages:
             continue
         if HEADING.match(line) and len(line) < 80:
             section = line
+            base = line
+            continue
+        # inside the societies section, start a new sub-section per campus
+        if base.startswith("IX") and CAMPUS.match(line) and len(line) < 40:
+            section = f"{base} - {line}"
             continue
         if section not in sections:
             sections[section] = []

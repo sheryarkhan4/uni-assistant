@@ -21,7 +21,8 @@ collection = client.create_collection(
 
 collection.add(
     ids=[c["id"] for c in chunks],
-    documents=[c["text"] for c in chunks],
+    # the section name is embedded together with the text
+    documents=[f"{c['section']}\n{c['text']}" for c in chunks],
     metadatas=[
         {
             "source": c["source"],

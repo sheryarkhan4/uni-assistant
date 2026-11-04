@@ -23,7 +23,7 @@ with open(QUESTIONS_FILE, encoding="utf-8-sig", newline="") as f:
 
 results = []
 for n, r in enumerate(rows, start=1):
-    expected = parse_pages(r.get("Page"))
+    expected = parse_pages(r.get("Page") or r.get("page"))
     res = collection.query(query_texts=[r["Question"]], n_results=K)
     metas = res["metadatas"][0]
 

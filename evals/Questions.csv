@@ -1,6 +1,21 @@
-ID,Question,Correct answer,source document,page,section,type
-1,Until when can I add or drop a course?,During the first two weeks of the semester. Students admitted in their first semester cannot add/drop,Student Handbook 2026,21,VI - Semester Rules,Policy
-2,Is smoking allowed on campus?,"No. It is strictly prohibited. Violators must pay a fine, and repeated cases may face disciplinary action.",Student Handbook 2026,3,Code of Conduct,Policy
-3,What is the minimum punishment for cheating in an exam?,"Zero marks in that test, assignment, midterm, or final. If referred to the Department Disciplinary Committee, the minimum becomes an F grade in that course.",Student Handbook 2026,16,III - Disciplinary Conduct,Policy
-4,"How many books can an undergraduate borrow, and for how long?","4 items for 2 weeks, with up to 2 renewals. The fine is PKR 10 per item per day, capped at PKR 5,000.",Student Handbook 2026,25,VII - Library Services,Fact
-5,Which campuses have in-campus hostels?,Chiniot-Faisalabad and Peshawar.,Student Handbook 2026,37,X - Student Facilities,Fact
+ID,Question,Correct answer,Source document,Page,Printed page,Section,Type
+1,Until when can I add or drop a course?,During the first two weeks of the semester. Students admitted in their first semester cannot add/drop,Student Handbook 2026,29,21,VI - Semester Rules,Policy
+2,Is smoking allowed on campus?,"No. It is strictly prohibited. Violators must pay a fine, and repeated cases may face disciplinary action.",Student Handbook 2026,11,3,Code of Conduct,Policy
+3,What is the minimum punishment for cheating in an exam?,"Zero marks in that test, assignment, midterm, or final. If referred to the Department Disciplinary Committee, the minimum becomes an F grade in that course.",Student Handbook 2026,24,16,III - Disciplinary Conduct,Policy
+4,"How many books can an undergraduate borrow, and for how long?","4 items for 2 weeks, with up to 2 renewals. The fine is PKR 10 per item per day, capped at PKR 5,000.",Student Handbook 2026,33,25,VII - Library Services,Fact
+5,Which campuses have in-campus hostels?,Chiniot-Faisalabad and Peshawar.,Student Handbook 2026,45,37,X - Student Facilities,Fact
+6,What is the fine for breaking lab rules?,"Rs. 500 and/or disciplinary action and loss of lab privileges.",Student Handbook 2026,38,30,VIII - Computer Lab Rules,Fact
+7,Can I retake an exam I missed because of illness?,"Yes, apply for a retake with valid proof. Severe illness needs a hospitalization certificate and bill; the retake policy also lists a medical certificate for high fever or asthma.",Student Handbook 2026,"29, 46","21, 38",VI - Semester Rules; XI - Retake Policy,Procedure
+8,What is the recommended course load per semester for BS students?,"5 courses for BS (3 for MS).",Student Handbook 2026,11,3,Code of Conduct,Fact
+9,What CGPA do I need to keep my financial assistance (loan)?,"It is discontinued if CGPA falls below 2.00 for undergraduate (2.5 for graduate).",Student Handbook 2026,18,10,II - Financial Rules,Fact
+10,What GPA is needed to continue a merit scholarship?,"Semester GPA of 3.0 or higher.",Student Handbook 2026,20,12,II - Financial Rules,Fact
+11,How many people are needed to book a library group study room?,"At least three members, for one hour (extendable if no other booking).",Student Handbook 2026,31,23,VII - Library Services and Rules,Fact
+12,Is generative AI allowed in lab courses?,"Generally prohibited unless the lab instructor explicitly allows it; about 10% of labs allow it.",Student Handbook 2026,57,49,XII - Policy on Generative AI Based Tools,Policy
+13,Which societies are on the Peshawar campus?,"Includes NUCES ACM and IEEE chapters, MSP Society, FAST Sports Guild, eGaming Society, Takhleeq, Kirdar, FAST CARE Society and others.",Student Handbook 2026,44,36,IX - Student Societies on Campuses,Fact
+14,How soon must I inform the Academic Office if I miss classes?,"Within two days. Late applications are not entertained.",Student Handbook 2026,30,22,VI - Semester Rules,Procedure
+15,Can I take my mobile phone into the exam hall?,"No. Mobile phones, smart watches and other electronic devices are not allowed.",Student Handbook 2026,26,18,V - Examination Rules,Policy
+16,Are shorts allowed on campus?,"No. Students may not wear shorts or sleeveless shirts.",Student Handbook 2026,12,4,Code of Conduct,Policy
+17,For how many semesters can a bachelor's student get an internal scholarship?,"Maximum 8 semesters.",Student Handbook 2026,20,12,II - Financial Rules,Fact
+18,When do I have to start repaying a study loan?,"Three months after graduation or getting a job, whichever is earlier, and fully repaid within four years.",Student Handbook 2026,"18, 22","10, 14",II - Financial Rules,Fact
+19,What is the tuition fee per semester?,"Not in the handbook. The bot should say it couldn't find this.",Student Handbook 2026,,,,Trick
+20,What is today's cafeteria menu?,"Not in the handbook. The bot should say it couldn't find this.",Student Handbook 2026,,,,Trick

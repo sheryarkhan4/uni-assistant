@@ -5,10 +5,17 @@ from pathlib import Path
 import chromadb
 from dotenv import load_dotenv
 from google import genai
+from google.genai import types
 
 load_dotenv(Path(__file__).resolve().parents[2] / ".env")
-client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
-MODEL = "gemini-3.8-flash"   # change if AI Studio lists a newer free model
+
+client = genai.Client(
+    api_key=os.getenv("GEMINI_API_KEY"),
+    http_options=types.HttpOptions(timeout=30000),  # 30 seconds
+)
+
+# Tried in order. Replace or add names that AI Studio currently lists.
+MODELS = ["gemini-3.8-flash", "gemini-3.5-flash"]
 
 db = chromadb.PersistentClient(path="chroma_db")
 collection = db.get_collection("handbook")
@@ -25,20 +32,21 @@ Question: {question}
 """
 
 
-def call_llm(prompt, retries=4):
-    for attempt in range(retries):
-        try:
-            reply = client.models.generate_content(model=MODEL, contents=prompt)
-            return reply.text
-        except Exception as e:
-            msg = str(e)
-            busy = "503" in msg or "429" in msg
-            if busy and attempt < retries - 1:
-                wait = 5 * (attempt + 1)
-                print(f"  (server busy, retrying in {wait}s...)")
-                time.sleep(wait)
-            else:
-                return f"Sorry, the AI service is unavailable right now. ({msg[:80]})"
+def call_llm(prompt, rounds=2):
+    last_error = ""
+    for round_no in range(rounds):
+        for model in MODELS:
+            try:
+                print(f"Calling {model}...", flush=True)
+                reply = client.models.generate_content(model=model, contents=prompt)
+                return reply.text
+            except Exception as e:
+                last_error = str(e)
+                print(f"  {model} failed: {last_error[:120]}", flush=True)
+        if round_no < rounds - 1:
+            print("  All models busy, waiting 10s...", flush=True)
+            time.sleep(10)
+    return f"Sorry, the AI service is unavailable right now. ({last_error[:80]})"
 
 
 def ask(question, k=5):
