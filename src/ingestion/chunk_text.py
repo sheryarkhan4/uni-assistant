@@ -82,7 +82,72 @@ for i, (name, items) in enumerate(chunks):
         "page_end": items[-1][0],
         "text": " ".join(l for _, l in items),
     })
+# 3b) Hand-written chunks for tables that extract badly from the PDF
+MANUAL_CHUNKS = [
+    {
+        "section": "VII - LIBRARY SERVICES AND RULES - Loan limits table",
+        "page_start": 33,
+        "page_end": 33,
+        "text": (
+            "Library loan rules by patron group. "
+            "Undergraduate students can borrow 4 items, renew up to 2 times, "
+            "with a loan period of 2 weeks. "
+            "Graduate students can borrow 5 items, renew up to 2 times, "
+            "with a loan period of 1 month. "
+            "PhD students can borrow 7 items, renew up to 2 times, "
+            "with a loan period of 1 month. "
+            "For all groups the fine is PKR 10 per item per day, "
+            "with a maximum fine (ceiling) of PKR 5,000."
+        ),
+    },
+    {
+        "section": "XI. Policy on Retake Examination - Cases considered",
+        "page_start": 46,
+        "page_end": 46,
+        "text": (
+            "A retake examination application may be considered in these cases. "
+            "Marriage of self or sibling: wedding card and marriage certificate required. "
+            "Severe illness (hospitalization of self or an immediate family member): "
+            "hospitalization certificate and hospital bill required. "
+            "Death of an immediate family member: certificate required. "
+            "High fever, diarrhea or asthma (self): medical certificate required. "
+            "Severe injury that disrupts the ability to appear in the exam: "
+            "supporting documents and medical reports required. "
+            "ISSB examination or Iqama renewal: dates must collide with the exam date, "
+            "documentary proof required. "
+            "Religious festival with fixed dates such as Hajj: travel documents required."
+        ),
+    },
+    {
+        "section": "XI. Policy on Retake Examination - Cases not considered and notes",
+        "page_start": 46,
+        "page_end": 47,
+        "text": (
+            "A retake examination application will NOT be considered for: "
+            "habitual applicants with more than 5 retake requests in their academic career; "
+            "applications with incomplete documents; coughs and colds; "
+            "religious events with flexible dates such as Umrah or Aitekaf; "
+            "minor injuries; marriage of cousins; and any other case not covered in the table. "
+            "Notes: all applications with supporting documents must be submitted within the "
+            "specified timeframe on Flex. A student travelling during exams for a valid reason "
+            "may take the same exam at a remote campus on the same day and time. "
+            "Immediate family member means sibling, parent and grandparents. "
+            "If in doubt, contact the office before the exam; extra time may be allowed for a "
+            "student with a medical condition. These are guidelines only: the final decision "
+            "rests with the Campus Committee and the Campus Director."
+        ),
+    },
+]
 
+for j, m in enumerate(MANUAL_CHUNKS):
+    out.append({
+        "id": f"manual_{j:02d}",
+        "source": SOURCE,
+        "section": m["section"],
+        "page_start": m["page_start"],
+        "page_end": m["page_end"],
+        "text": m["text"],
+    })
 with open(OUT_FILE, "w", encoding="utf-8") as f:
     json.dump(out, f, ensure_ascii=False, indent=2)
 

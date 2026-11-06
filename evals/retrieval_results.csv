@@ -1,21 +1,21 @@
 ID,Question,Expected pages,Answerable,Rank of correct chunk,Retrieved pages
-1,Until when can I add or drop a course?,29,True,1,29-30 | 19-20 | 19-19 | 18-18 | 17-17
+1,Until when can I add or drop a course?,29,True,1,29-30 | 19-20 | 19-19 | 33-33 | 18-18
 2,Is smoking allowed on campus?,11,True,1,10-11 | 37-37 | 11-11 | 46-47 | 31-32
 3,What is the minimum punishment for cheating in an exam?,24,True,2,26-27 | 23-24 | 26-26 | 23-23 | 27-28
-4,"How many books can an undergraduate borrow, and for how long?",33,True,4,19-20 | 18-18 | 19-19 | 33-33 | 32-33
+4,"How many books can an undergraduate borrow, and for how long?",33,True,1,33-33 | 19-20 | 18-18 | 19-19 | 33-33
 5,Which campuses have in-campus hostels?,45,True,1,45-45 | 44-44 | 43-43 | 33-34 | 42-43
 6,What is the fine for breaking lab rules?,38,True,1,38-38 | 37-37 | 37-38 | 23-24 | 10-11
-7,Can I retake an exam I missed because of illness?,"29,46",True,1,46-47 | 46-47 | 29-29 | 27-28 | 26-26
+7,Can I retake an exam I missed because of illness?,"29,46",True,1,46-47 | 46-47 | 46-46 | 46-47 | 29-29
 8,What is the recommended course load per semester for BS students?,11,True,3,19-20 | 19-19 | 11-11 | 18-18 | 29-30
 9,What CGPA do I need to keep my financial assistance (loan)?,18,True,1,18-19 | 22-22 | 18-18 | 20-21 | 19-20
 10,What GPA is needed to continue a merit scholarship?,20,True,3,19-19 | 18-19 | 19-20 | 20-21 | 21-21
-11,How many people are needed to book a library group study room?,31,True,1,31-32 | 31-31 | 32-33 | 34-35 | 33-34
+11,How many people are needed to book a library group study room?,31,True,1,31-32 | 31-31 | 33-33 | 32-33 | 34-35
 12,Is generative AI allowed in lab courses?,57,True,2,55-56 | 56-57 | 57-57 | 48-49 | 58-59
 13,Which societies are on the Peshawar campus?,44,True,1,44-44 | 45-45 | 43-43 | 42-42 | 40-42
-14,How soon must I inform the Academic Office if I miss classes?,30,True,1,29-30 | 29-29 | 46-47 | 30-30 | 26-26
-15,Can I take my mobile phone into the exam hall?,26,True,1,26-26 | 31-32 | 26-27 | 46-47 | 37-37
+14,How soon must I inform the Academic Office if I miss classes?,30,True,1,29-30 | 29-29 | 46-47 | 30-30 | 46-47
+15,Can I take my mobile phone into the exam hall?,26,True,1,26-26 | 31-32 | 26-27 | 46-47 | 46-47
 16,Are shorts allowed on campus?,12,True,2,10-11 | 11-12 | 11-11 | 31-32 | 9-10
 17,For how many semesters can a bachelor's student get an internal scholarship?,20,True,1,19-20 | 18-19 | 19-19 | 22-22 | 20-21
-18,When do I have to start repaying a study loan?,"18,22",True,1,22-22 | 18-19 | 19-20 | 18-18 | 19-19
+18,When do I have to start repaying a study loan?,"18,22",True,1,22-22 | 33-33 | 18-19 | 19-20 | 18-18
 19,What is the tuition fee per semester?,,False,,18-18 | 19-20 | 19-19 | 18-19 | 20-21
 20,What is today's cafeteria menu?,,False,,31-32 | 45-45 | 39-40 | 44-44 | 10-11

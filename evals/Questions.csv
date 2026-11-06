@@ -19,3 +19,5 @@ ID,Question,Correct answer,Source document,Page,Printed page,Section,Type
 18,When do I have to start repaying a study loan?,"Three months after graduation or getting a job, whichever is earlier, and fully repaid within four years.",Student Handbook 2026,"18, 22","10, 14",II - Financial Rules,Fact
 19,What is the tuition fee per semester?,"Not in the handbook. The bot should say it couldn't find this.",Student Handbook 2026,,,,Trick
 20,What is today's cafeteria menu?,"Not in the handbook. The bot should say it couldn't find this.",Student Handbook 2026,,,,Trick
+21,Can I apply for a retake because I had a cold?,"No. Coughs and colds are not accepted for retake applications.",Student Handbook 2026,"46, 47","38, 39",XI - Policy on Retake Examination,Policy
+22,What is the maximum fine for late library books?,"PKR 5,000 (PKR 10 per item per day).",Student Handbook 2026,33,25,VII - Library Services,Fact
